@@ -1,0 +1,13 @@
+<nav class="navbar">
+  <a class="logo" routerLink="/">🏆 SportPortál</a>
+  <button class="hamburger" (click)="nyitva = !nyitva">☰</button>
+  <ul [class.open]="nyitva">
+    <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Kezdőlap</a></li>
+    <li><a routerLink="/esemenyek" routerLinkActive="active">Események</a></li>
+    <li><a routerLink="/csapatok" routerLinkActive="active">Csapatok</a></li>
+    <li><a routerLink="/ranglista" routerLinkActive="active">Ranglista</a></li>
+    <li><a routerLink="/hirek" routerLinkActive="active">Hírek</a></li>
+    <li><a routerLink="/kedvencek" routerLinkActive="active">Kedvencek</a></li>
+    <li><a routerLink="/kapcsolat" routerLinkActive="active">Kapcsolat</a></li>
+  </ul>
+</nav>

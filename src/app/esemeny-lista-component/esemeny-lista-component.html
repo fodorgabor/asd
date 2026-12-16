@@ -1,0 +1,16 @@
+<div *ngIf="betoltes(); else Betolott">
+  <p>Betöltés...</p>
+</div>
+
+<ng-template #Betolott>
+  <div class="kartyak">
+    <div class="kartya" *ngFor="let e of esemenyek()">
+      <h3>{{ e.nev }}</h3>
+      <p>{{ e.sportag }}</p>
+      <p>{{ e.datum }}</p>
+      <p>{{ e.helyszin }}</p>
+      <a [routerLink]="['/esemenyek', e.id]">Részletek</a>
+      <button (click)="kedvencre(e)">⭐</button>
+    </div>
+  </div>
+</ng-template>

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nev": "Budapest Maraton",
+    "sportag": "Futás",
+    "datum": "2027-05-09",
+    "helyszin": "Budapest",
+    "leiras": "Nemzetközi maratoni futóverseny a belvárosban, a Duna-parti útvonalon.",
+    "kep": "assets/maraton.jpg"
+  },
+  {
+    "id": 2,
+    "nev": "Bajnokok Ligája döntő",
+    "sportag": "Labdarúgás",
+    "datum": "2027-05-29",
+    "helyszin": "Madrid",
+    "leiras": "A két legjobb európai csapat összecsapása a kontinens legrangosabb klubtrófeájáért.",
+    "kep": "assets/blfinal.jpg"
+  },
+  {
+    "id": 3,
+    "nev": "Magyar Kupa döntő",
+    "sportag": "Labdarúgás",
+    "datum": "2027-05-15",
+    "helyszin": "Debrecen",
+    "leiras": "A hazai labdarúgó kupasorozat fináléja, telt házas stadionnal.",
+    "kep": "assets/magyarkupa.jpg"
+  },
+  {
+    "id": 4,
+    "nev": "Kosárlabda Final Four",
+    "sportag": "Kosárlabda",
+    "datum": "2027-04-24",
+    "helyszin": "Győr",
+    "leiras": "A négy legjobb csapat egy hétvégén dönt a bajnoki címről.",
+    "kep": "assets/finalfour.jpg"
+  },
+  {
+    "id": 5,
+    "nev": "Országos Úszóbajnokság",
+    "sportag": "Úszás",
+    "datum": "2027-06-12",
+    "helyszin": "Budapest",
+    "leiras": "A hazai úszóélmezőny legjobbjai a Duna Arénában mérik össze erejüket.",
+    "kep": "assets/uszas.jpg"
+  },
+  {
+    "id": 6,
+    "nev": "Kézilabda EB selejtező",
+    "sportag": "Kézilabda",
+    "datum": "2027-03-20",
+    "helyszin": "Szeged",
+    "leiras": "A magyar válogatott hazai pályán játszik az Európa-bajnoki részvételért.",
+    "kep": "assets/kezilabda.jpg"
+  },
+  {
+    "id": 7,
+    "nev": "Hungarian Open Tenisz",
+    "sportag": "Tenisz",
+    "datum": "2027-07-18",
+    "helyszin": "Budapest",
+    "leiras": "Nemzetközi férfi tenisztorna salakpályán, világklasszis résztvevőkkel.",
+    "kep": "assets/tenisz.jpg"
+  },
+  {
+    "id": 8,
+    "nev": "Vízilabda Bajnokok Ligája négyes döntő",
+    "sportag": "Vízilabda",
+    "datum": "2027-06-05",
+    "helyszin": "Dubrovnik",
+    "leiras": "Az európai vízilabda legjobb négy klubja küzd a kontinensbajnoki címért.",
+    "kep": "assets/vizilabda.jpg"
+  },
+  {
+    "id": 9,
+    "nev": "Balaton Átúszás",
+    "sportag": "Úszás",
+    "datum": "2027-07-24",
+    "helyszin": "Balatonboglár",
+    "leiras": "Több ezer úszó vág neki a Balaton leghíresebb nyíltvízi távjának.",
+    "kep": "assets/balaton.jpg"
+  },
+  {
+    "id": 10,
+    "nev": "Városi Félmaraton",
+    "sportag": "Futás",
+    "datum": "2027-04-11",
+    "helyszin": "Pécs",
+    "leiras": "Családbarát félmaratoni futás látványos belvárosi útvonalon, amatőröknek is.",
+    "kep": "assets/felmaraton.jpg"
+  },
+  {
+    "id": 11,
+    "nev": "Jégkorong Bajnokság döntő",
+    "sportag": "Jégkorong",
+    "datum": "2027-04-03",
+    "helyszin": "Miskolc",
+    "leiras": "A hazai jégkorongszezon záró mérkőzése, ahol eldől a bajnoki cím sorsa.",
+    "kep": "assets/jegkorong.jpg"
+  },
+  {
+    "id": 12,
+    "nev": "Streetball Kupa",
+    "sportag": "Kosárlabda",
+    "datum": "2027-08-14",
+    "helyszin": "Debrecen",
+    "leiras": "Szabadtéri 3x3 kosárlabdatorna csapatoknak, DJ-vel és kísérőprogramokkal.",
+    "kep": "assets/streetball.jpg"
+  }
+]

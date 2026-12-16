@@ -1,0 +1,100 @@
+.kedvencek-oldal {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+  color: #172033;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+.kedvenc-szekcio {
+  margin-top: 2.5rem;
+}
+
+.kartya-racs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.kedvenc-kartya {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  border: 1px solid #e1e7ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgb(23 32 51 / 7%);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.kedvenc-kartya:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 26px rgb(23 32 51 / 14%);
+}
+
+.kedvenc-kartya h3 {
+  margin: 0.4rem 0;
+}
+
+.meta {
+  color: #52647a;
+  font-size: 0.9rem;
+}
+
+.kartya-muveletek {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+a {
+  color: #155eef;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+button {
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  border-radius: 8px;
+  background: #b42318;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 4px 12px rgb(180 35 24 / 25%);
+}
+
+.ures-allapot,
+.allapot,
+.hiba {
+  padding: 1.25rem;
+  border-radius: 10px;
+  background: #f3f6fa;
+}
+
+.hiba {
+  color: #b42318;
+}
+
+@media (max-width: 600px) {
+  .kedvencek-oldal {
+    width: min(100% - 1.25rem, 1120px);
+    padding-top: 1.25rem;
+  }
+
+  .kartya-racs {
+    grid-template-columns: 1fr;
+  }
+}

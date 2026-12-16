@@ -1,0 +1,30 @@
+import { Routes } from '@angular/router';
+import { CsapatDetailComponent } from './csapat-detail-component/csapat-detail-component';
+import { CsapatFormComponent } from './csapat-form-component/csapat-form-component';
+import { CsapatListaComponent } from './csapat-lista-component/csapat-lista-component';
+import { EsemenyDetailComponent } from './esemeny-detail-component/esemeny-detail-component';
+import { EsemenyFormComponent } from './esemeny-form-component/esemeny-form-component';
+import { EsemenyListaComponent } from './esemeny-lista-component/esemeny-lista-component';
+import { EsemenySportagComponent } from './esemeny-sportag-component/esemeny-sportag-component';
+import { HirekComponent } from './hirek-component/hirek-component';
+import { HomeComponent } from './home-component/home-component';
+import { KapcsolatComponent } from './kapcsolat-component/kapcsolat-component';
+import { KedvencekComponent } from './kedvencek-component/kedvencek-component';
+import { RanglistaComponent } from './ranglista-component/ranglista-component';
+
+export const routes: Routes = [
+    { path: '', component: HomeComponent },
+    { path: 'esemenyek', component: EsemenyListaComponent },
+    { path: 'esemenyek/:id', component: EsemenyDetailComponent },
+    { path: 'esemenyek/:id/szerkeszt', component: EsemenyFormComponent },
+    { path: 'esemenyek/uj', component: EsemenyFormComponent },
+    { path: 'esemenyek/sportag/:nev', component: EsemenySportagComponent },
+    { path: 'csapatok', component: CsapatListaComponent },
+    { path: 'csapatok/:id', component: CsapatDetailComponent },
+    { path: 'csapatok/uj', component: CsapatFormComponent },
+    { path: 'ranglista', component: RanglistaComponent },
+    { path: 'hirek', component: HirekComponent },
+    { path: 'kedvencek', component: KedvencekComponent },
+    { path: 'kapcsolat', component: KapcsolatComponent },
+    { path: '**', redirectTo: '' }
+];

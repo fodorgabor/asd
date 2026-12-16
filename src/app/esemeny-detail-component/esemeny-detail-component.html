@@ -1,0 +1,23 @@
+<div *ngIf="betoltes(); else Betoltve">
+  <p>Betöltés...</p>
+</div>
+
+<ng-template #Betoltve>
+  <div class="reszletek" *ngIf="esemeny() as e; else NincsTalalat">
+    <h2>{{ e.nev }}</h2>
+    <p><strong>Sportág:</strong> {{ e.sportag }}</p>
+    <p><strong>Dátum:</strong> {{ e.datum }}</p>
+    <p><strong>Helyszín:</strong> {{ e.helyszin }}</p>
+    <p><strong>Leírás:</strong> {{ e.leiras }}</p>
+
+    <div class="gombok">
+      <a [routerLink]="['/esemenyek']">← Vissza a listához</a>
+      <a [routerLink]="['/esemenyek', e.id, 'szerkeszt']">Szerkesztés</a>
+    </div>
+  </div>
+</ng-template>
+
+<ng-template #NincsTalalat>
+  <p>Az esemény nem található.</p>
+  <a [routerLink]="['/esemenyek']">← Vissza a listához</a>
+</ng-template>

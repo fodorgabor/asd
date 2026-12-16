@@ -1,0 +1,52 @@
+<section class="kedvencek-oldal">
+  <h1>Kedvenceim</h1>
+
+  <div *ngIf="betoltes(); else Betolott" class="allapot" role="status">
+    <p>Kedvencek betöltése...</p>
+  </div>
+
+  <ng-template #Betolott>
+    <p *ngIf="hiba()" class="hiba" role="alert">{{ hiba() }}</p>
+
+    <p
+      *ngIf="!hiba() && megjelenitettEsemenyek().length === 0 && megjelenitettCsapatok().length === 0"
+      class="ures-allapot"
+    >
+      Még nincs kedvenced.
+    </p>
+
+    <section *ngIf="megjelenitettEsemenyek().length > 0" class="kedvenc-szekcio">
+      <h2>Kedvenc események</h2>
+      <div class="kartya-racs">
+        <article class="kedvenc-kartya" *ngFor="let esemeny of megjelenitettEsemenyek()">
+          <div class="kartya-tartalom">
+            <p class="meta">{{ esemeny.sportag }} · {{ esemeny.datum }}</p>
+            <h3>{{ esemeny.nev }}</h3>
+            <p>{{ esemeny.helyszin }}</p>
+          </div>
+          <div class="kartya-muveletek">
+            <a [routerLink]="['/esemenyek', esemeny.id]">Részletek</a>
+            <button type="button" (click)="eltavolitEsemenyt(esemeny.id)">Eltávolítás</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section *ngIf="megjelenitettCsapatok().length > 0" class="kedvenc-szekcio">
+      <h2>Kedvenc csapatok</h2>
+      <div class="kartya-racs">
+        <article class="kedvenc-kartya" *ngFor="let csapat of megjelenitettCsapatok()">
+          <div class="kartya-tartalom">
+            <p class="meta">{{ csapat.sportag }} · {{ csapat.alapitva }} óta</p>
+            <h3>{{ csapat.nev }}</h3>
+            <p>Edző: {{ csapat.edzo }} · Pont: {{ csapat.pont }}</p>
+          </div>
+          <div class="kartya-muveletek">
+            <a [routerLink]="['/csapatok', csapat.id]">Részletek</a>
+            <button type="button" (click)="eltavolitCsapatot(csapat.id)">Eltávolítás</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </ng-template>
+</section>

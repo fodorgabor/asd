@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nev": "Fradi",
+    "sportag": "Labdarúgás",
+    "edzo": "Dejan Stanković",
+    "alapitva": 1899,
+    "logo": "assets/fradi.png",
+    "pont": 45
+  },
+  {
+    "id": 2,
+    "nev": "MAV Elit",
+    "sportag": "Kosárlabda",
+    "edzo": "Horváth Zsolt",
+    "alapitva": 2002,
+    "logo": "assets/mav.png",
+    "pont": 39
+  },
+  {
+    "id": 3,
+    "nev": "Debreceni Sasok",
+    "sportag": "Labdarúgás",
+    "edzo": "Kovács Péter",
+    "alapitva": 1902,
+    "logo": "assets/sasok.png",
+    "pont": 41
+  },
+  {
+    "id": 4,
+    "nev": "Szegedi Kézilabda Klub",
+    "sportag": "Kézilabda",
+    "edzo": "Nagy Gábor",
+    "alapitva": 1975,
+    "logo": "assets/szegedkk.png",
+    "pont": 52
+  },
+  {
+    "id": 5,
+    "nev": "Győri Vikingek",
+    "sportag": "Kosárlabda",
+    "edzo": "Szabó Andrea",
+    "alapitva": 1988,
+    "logo": "assets/vikingek.png",
+    "pont": 36
+  },
+  {
+    "id": 6,
+    "nev": "Budapest Delfinek",
+    "sportag": "Vízilabda",
+    "edzo": "Varga Tamás",
+    "alapitva": 1994,
+    "logo": "assets/delfinek.png",
+    "pont": 48
+  },
+  {
+    "id": 7,
+    "nev": "Miskolci Jegesmedvék",
+    "sportag": "Jégkorong",
+    "edzo": "Tóth Balázs",
+    "alapitva": 1965,
+    "logo": "assets/jegesmedvek.png",
+    "pont": 33
+  },
+  {
+    "id": 8,
+    "nev": "Pécsi Villám",
+    "sportag": "Labdarúgás",
+    "edzo": "Molnár István",
+    "alapitva": 1946,
+    "logo": "assets/villam.png",
+    "pont": 28
+  }
+]

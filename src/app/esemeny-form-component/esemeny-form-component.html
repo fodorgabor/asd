@@ -1,0 +1,45 @@
+<form class="urlap" [formGroup]="urlap" (ngSubmit)="mentes()">
+  <h2>{{ szerkesztes ? 'Esemény szerkesztése' : 'Új esemény' }}</h2>
+
+  <div class="mezo">
+    <label for="nev">Név *</label>
+    <input id="nev" type="text" formControlName="nev">
+    <small class="hiba" *ngIf="hibas('nev')">A név megadása kötelező.</small>
+  </div>
+
+  <div class="mezo">
+    <label for="sportag">Sportág *</label>
+    <input id="sportag" type="text" formControlName="sportag">
+    <small class="hiba" *ngIf="hibas('sportag')">A sportág megadása kötelező.</small>
+  </div>
+
+  <div class="sor">
+    <div class="mezo">
+      <label for="datum">Dátum *</label>
+      <input id="datum" type="date" formControlName="datum">
+      <small class="hiba" *ngIf="hibas('datum')">A dátum megadása kötelező.</small>
+    </div>
+
+    <div class="mezo">
+      <label for="helyszin">Helyszín *</label>
+      <input id="helyszin" type="text" formControlName="helyszin">
+      <small class="hiba" *ngIf="hibas('helyszin')">A helyszín megadása kötelező.</small>
+    </div>
+  </div>
+
+  <div class="mezo">
+    <label for="leiras">Leírás</label>
+    <textarea id="leiras" rows="4" formControlName="leiras"></textarea>
+  </div>
+
+  <div class="mezo">
+    <label for="kep">Kép elérési útja</label>
+    <input id="kep" type="text" formControlName="kep" placeholder="assets/kep.jpg">
+  </div>
+
+  <div class="gombok">
+    <button type="submit" class="gomb mentes">Mentés</button>
+    <a routerLink="/esemenyek" class="gomb megse">Mégse</a>
+    <button type="button" class="gomb torles" *ngIf="szerkesztes" (click)="torles()">Törlés</button>
+  </div>
+</form>

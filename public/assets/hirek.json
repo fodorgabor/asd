@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "cim": "Rekordszámú nevezés a Budapest Maratonra",
+    "rovid_leiras": "Idén már több mint húszezren neveztek a népszerű futóversenyre, a szervezők új rajtzónákat nyitnak.",
+    "datum": "2026-12-10",
+    "kep": "assets/hir_maraton.jpg"
+  },
+  {
+    "id": 2,
+    "cim": "A Fradi megnyerte a rangadót",
+    "rovid_leiras": "Hazai pályán, két gólos hátrányból fordítva győzött a zöld-fehér csapat.",
+    "datum": "2026-12-08",
+    "kep": "assets/hir_fradi.jpg"
+  },
+  {
+    "id": 3,
+    "cim": "Új edző érkezik a MAV Elit kispadjára",
+    "rovid_leiras": "A kosárlabdaklub bejelentette a szakmai stáb átalakítását a tavaszi szezon előtt.",
+    "datum": "2026-12-05",
+    "kep": "assets/hir_mav.jpg"
+  },
+  {
+    "id": 4,
+    "cim": "Magyar úszósikerek a rövidpályás Eb-n",
+    "rovid_leiras": "Három arany- és két ezüstérmet szereztek a magyar versenyzők a kontinensviadalon.",
+    "datum": "2026-12-03",
+    "kep": "assets/hir_uszas.jpg"
+  },
+  {
+    "id": 5,
+    "cim": "Felújítják a szegedi sportcsarnokot",
+    "rovid_leiras": "A kézilabda EB-selejtező előtt befejeződik a csarnok modernizálása.",
+    "datum": "2026-11-29",
+    "kep": "assets/hir_szeged.jpg"
+  },
+  {
+    "id": 6,
+    "cim": "Elindult a jegyértékesítés a Magyar Kupa döntőre",
+    "rovid_leiras": "A debreceni fináléra már az első napon több ezer jegy elkelt.",
+    "datum": "2026-11-25",
+    "kep": "assets/hir_kupa.jpg"
+  },
+  {
+    "id": 7,
+    "cim": "Vízilabda: a Budapest Delfinek az élen telel",
+    "rovid_leiras": "A fővárosi csapat veretlenül zárta az őszi szezont a bajnokságban.",
+    "datum": "2026-11-20",
+    "kep": "assets/hir_vizilabda.jpg"
+  },
+  {
+    "id": 8,
+    "cim": "Streetball Kupa: megnyílt a regisztráció",
+    "rovid_leiras": "Idén is várják a 3x3 kosárlabdacsapatok jelentkezését a debreceni szabadtéri tornára.",
+    "datum": "2026-11-15",
+    "kep": "assets/hir_streetball.jpg"
+  }
+]

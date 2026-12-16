@@ -1,0 +1,70 @@
+<main class="kapcsolat-oldal">
+  <section class="kapcsolat-panel">
+    <h1>Kapcsolat</h1>
+    <p class="bevezeto">Kérdésed vagy észrevételed van? Írj nekünk!</p>
+
+    <p *ngIf="sikeresKuldes()" class="siker-uzenet" role="status">
+      Köszönjük, üzeneted megérkezett!
+    </p>
+    <p *ngIf="hiba()" class="hiba-uzenet" role="alert">{{ hiba() }}</p>
+
+    <form [formGroup]="kapcsolatForm" (ngSubmit)="kuldes()" novalidate>
+      <div class="mezo">
+        <label for="nev">Név</label>
+        <input id="nev" type="text" formControlName="nev" autocomplete="name">
+        <small
+          *ngIf="kapcsolatForm.controls.nev.invalid &&
+            (kapcsolatForm.controls.nev.touched || kapcsolatForm.controls.nev.dirty)"
+          class="mezo-hiba"
+        >
+          <span *ngIf="kapcsolatForm.controls.nev.hasError('required')">A név megadása kötelező.</span>
+          <span *ngIf="kapcsolatForm.controls.nev.hasError('minlength')">A név legalább 2 karakter legyen.</span>
+        </small>
+      </div>
+
+      <div class="mezo">
+        <label for="email">E-mail-cím</label>
+        <input id="email" type="email" formControlName="email" autocomplete="email">
+        <small
+          *ngIf="kapcsolatForm.controls.email.invalid &&
+            (kapcsolatForm.controls.email.touched || kapcsolatForm.controls.email.dirty)"
+          class="mezo-hiba"
+        >
+          <span *ngIf="kapcsolatForm.controls.email.hasError('required')">Az e-mail-cím megadása kötelező.</span>
+          <span *ngIf="kapcsolatForm.controls.email.hasError('email')">Adj meg egy érvényes e-mail-címet.</span>
+        </small>
+      </div>
+
+      <div class="mezo">
+        <label for="targy">Tárgy</label>
+        <input id="targy" type="text" formControlName="targy">
+        <small
+          *ngIf="kapcsolatForm.controls.targy.invalid &&
+            (kapcsolatForm.controls.targy.touched || kapcsolatForm.controls.targy.dirty)"
+          class="mezo-hiba"
+        >
+          A tárgy megadása kötelező.
+        </small>
+      </div>
+
+      <div class="mezo">
+        <label for="uzenet">Üzenet</label>
+        <textarea id="uzenet" rows="6" formControlName="uzenet"></textarea>
+        <small
+          *ngIf="kapcsolatForm.controls.uzenet.invalid &&
+            (kapcsolatForm.controls.uzenet.touched || kapcsolatForm.controls.uzenet.dirty)"
+          class="mezo-hiba"
+        >
+          <span *ngIf="kapcsolatForm.controls.uzenet.hasError('required')">Az üzenet megadása kötelező.</span>
+          <span *ngIf="kapcsolatForm.controls.uzenet.hasError('minlength')">
+            Az üzenet legalább 10 karakter legyen.
+          </span>
+        </small>
+      </div>
+
+      <button type="submit" [disabled]="kuldesFolyamatban()">
+        {{ kuldesFolyamatban() ? 'Küldés...' : 'Üzenet küldése' }}
+      </button>
+    </form>
+  </section>
+</main>

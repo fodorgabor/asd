@@ -1,0 +1,28 @@
+<main class="hirek-oldal">
+  <h1>Sporthírek</h1>
+
+  <div *ngIf="betoltes(); else Betolott" class="allapot" role="status">
+    <p>Hírek betöltése...</p>
+  </div>
+
+  <ng-template #Betolott>
+    <p *ngIf="hiba()" class="hiba" role="alert">{{ hiba() }}</p>
+    <p *ngIf="!hiba() && hirek().length === 0" class="ures-allapot">
+      Nincs megjeleníthető hír.
+    </p>
+
+    <div *ngIf="hirek().length > 0" class="hir-racs">
+      <article class="hir-kartya" *ngFor="let hir of hirek()">
+        <div class="kep-keret">
+          <span class="kep-placeholder" aria-hidden="true">Sporthírek</span>
+          <img [src]="hir.kep" [alt]="hir.cim" (error)="kepHiba($event)">
+        </div>
+        <div class="hir-tartalom">
+          <p class="datum">{{ hir.datum | date:'yyyy. MM. dd.' }}</p>
+          <h2>{{ hir.cim }}</h2>
+          <p>{{ hir.rovid_leiras }}</p>
+        </div>
+      </article>
+    </div>
+  </ng-template>
+</main>
